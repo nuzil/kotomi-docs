@@ -1,6 +1,6 @@
 # Kotomi — Privacy Policy
 
-**Last updated: 28 July 2026**
+**Last updated: 14 September 2026**
 
 Kotomi is designed to work entirely on your device. This policy explains what data the app handles — and what it does not.
 
@@ -23,6 +23,18 @@ Kotomi contains no analytics, crash reporting, advertising, or tracking software
 ## No third-party or AI services
 
 This version of Kotomi does not send your words, sentences, or any other content to any server, translation service, or AI API. The dictionary is bundled inside the app and used fully offline.
+
+## Notifications
+
+Kotomi can send optional daily reminders to review your words. These reminders are scheduled locally on your device — nothing is sent to us or to any server, and you can turn them off at any time in your device's system settings.
+
+## Home screen widgets
+
+Kotomi's optional home screen widget shows a "word of the day" from your own lists. It reads only your local data on your device and sends nothing anywhere.
+
+## Pronunciation (text-to-speech)
+
+When you tap the speaker button, Kotomi asks your device's built-in speech feature to read the word aloud. Kotomi itself does not send your words to any server; however, your operating system's own speech engine (particularly on Android) may process the text according to your device's settings and its provider's privacy policy.
 
 ## When information leaves your device
 

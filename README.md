@@ -2,8 +2,8 @@
 
 **Build your own Japanese dictionary from the words you read.**
 
-Kotomi is a minimalist iOS app for learning Japanese vocabulary from the things
-you actually read. You collect your own words, look up readings, meanings and
+Kotomi is a minimalist iOS and Android app for learning Japanese vocabulary from the
+things you actually read. You collect your own words, look up readings, meanings and
 kanji breakdowns from a dictionary built into the app, and review them with
 spaced-repetition quizzes.
 
@@ -15,9 +15,12 @@ and progress stay on your device.
 - Build your own word lists from what you read
 - Offline lookup of readings (with romaji) and meanings
 - A simple kanji breakdown for every word
+- Tap to hear how a word is pronounced
 - Homophone picker (e.g. まつ, いる)
 - Spaced-repetition quizzes: Meaning, Reading, Writing, Mixed
 - Correct/incorrect streaks per word
+- A home screen widget with a word of the day
+- Optional daily review reminders
 
 ## Links
 
